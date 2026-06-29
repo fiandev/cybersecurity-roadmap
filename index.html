@@ -317,6 +317,10 @@
             background: var(--amber-bg);
             color: var(--amber);
         }
+        .rctf {
+            background: var(--teal-bg);
+            color: var(--teal);
+        }
         .rpaper {
             background: var(--blue-bg);
             color: var(--blue);
@@ -486,10 +490,14 @@
                             <li>TLS handshake, cipher suites, certificate chain</li>
                             <li>WebSocket protocol & upgrade mechanism</li>
                             <li>IPv4/IPv6, subnetting, routing, NAT</li>
+                            <li>ARP protocol, ARP spoofing, dan MITM pada LAN</li>
+                            <li>ICMP, traceroute, dan network diagnostic</li>
+                            <li>Firewall fundamentals: iptables, nftables, stateful inspection</li>
+                            <li>VPN protocols: WireGuard, OpenVPN, IPSec tunneling</li>
                         </ul>
                         <div class="slabel">Tools</div>
                         <div class="pills"><span class="pill">Wireshark</span><span class="pill">tcpdump</span><span
-                                class="pill">nmap</span><span class="pill">dig/nslookup</span></div>
+                                class="pill">nmap</span><span class="pill">dig/nslookup</span><span class="pill">netcat</span><span class="pill">masscan</span></div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
                             <li><span class="rtag rfree">Free</span>
@@ -506,6 +514,37 @@
                                 <div><a class="rname" href="https://www.youtube.com/@WebProgrammingUNPAS"
                                         target="_blank">Sandhika Galih – Jaringan Komputer (YouTube)</a><span
                                         class="rdesc">Penjelasan dasar jaringan bahasa Indonesia</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@NetworkChuck"
+                                        target="_blank">NetworkChuck (YouTube)</a><span class="rdesc">Penjelasan networking dengan gaya entertaining dan hands-on</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.professormesser.com/network-plus/n10-008/n10-008-video/n10-008-training-course/"
+                                        target="_blank">Professor Messer - Network+ Course</a><span class="rdesc">Kursus gratis CompTIA Network+ lengkap</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://iximiuz.com/en/posts/computer-networking-101/"
+                                        target="_blank">Computer Networking 101 - iximiuz</a><span class="rdesc">Panduan visual networking untuk developer</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/introtolan"
+                                        target="_blank">TryHackMe: Intro to LAN</a><span class="rdesc">Lab interaktif dasar LAN, ARP, DHCP</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/introtonetworking"
+                                        target="_blank">TryHackMe: Intro to Networking</a><span class="rdesc">OSI model, TCP/IP, dan tools dasar networking</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/wireshark"
+                                        target="_blank">TryHackMe: Wireshark 101</a><span class="rdesc">Belajar analisis traffic jaringan dengan Wireshark</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://cyberdefenders.org/"
+                                        target="_blank">CyberDefenders: Network Forensics</a><span class="rdesc">Challenge PCAP analysis dari komunitas blue team</span></div>
                             </li>
                         </ul>
                     </div>
@@ -525,13 +564,19 @@
                             <li>Python 3: requests, subprocess, socket, scapy</li>
                             <li>Environment variables, PATH manipulation</li>
                             <li>systemd, /proc, /sys exploration</li>
+                            <li>Log analysis: journalctl, syslog, /var/log parsing</li>
+                            <li>Containerization dasar: Docker, namespaces, cgroups</li>
+                            <li>Package management: apt, yum, pip, virtual environments</li>
+                            <li>Text processing: awk, sed, jq untuk JSON parsing</li>
                         </ul>
+                        <div class="slabel">Tools</div>
+                        <div class="pills"><span class="pill">bash</span><span class="pill">Python 3</span><span class="pill">tmux</span><span class="pill">vim/nano</span><span class="pill">Docker</span></div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
                             <li><span class="rtag rfree">Free</span>
                                 <div><a class="rname" href="https://overthewire.org/wargames/bandit/"
                                         target="_blank">OverTheWire: Bandit</a><span class="rdesc">Wargame Linux
-                                        interaktif level 0–34 — sangat direkomendasikan</span></div>
+                                        interaktif level 0-34 — sangat direkomendasikan</span></div>
                             </li>
                             <li><span class="rtag rfree">Free</span>
                                 <div><a class="rname" href="https://missing.csail.mit.edu/" target="_blank">MIT: The
@@ -542,6 +587,37 @@
                                 <div><a class="rname" href="https://www.petanikode.com/tutorial/linux/"
                                         target="_blank">PetaniKode – Tutorial Linux</a><span class="rdesc">Panduan Linux
                                         bahasa Indonesia dari dasar</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://linuxjourney.com/"
+                                        target="_blank">Linux Journey</a><span class="rdesc">Pembelajaran Linux interaktif dari pemula hingga mahir</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@JohnHammond010"
+                                        target="_blank">John Hammond (YouTube)</a><span class="rdesc">CTF writeups dan Linux hacking untuk pemula</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://automatetheboringstuff.com/"
+                                        target="_blank">Automate the Boring Stuff with Python</a><span class="rdesc">Belajar Python scripting untuk otomasi tugas</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/linuxfundamentalspart1"
+                                        target="_blank">TryHackMe: Linux Fundamentals</a><span class="rdesc">Seri 3 room untuk belajar Linux dari nol</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://overthewire.org/wargames/natas/"
+                                        target="_blank">OverTheWire: Natas</a><span class="rdesc">Wargame web + scripting — lanjutan setelah Bandit</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://cmdchallenge.com/"
+                                        target="_blank">CMD Challenge</a><span class="rdesc">Tantangan bash one-liner dari mudah hingga sulit</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.hackerrank.com/domains/shell"
+                                        target="_blank">HackerRank: Shell Scripting</a><span class="rdesc">Latihan bash scripting terstruktur dengan auto-grading</span></div>
                             </li>
                         </ul>
                     </div>
@@ -561,7 +637,13 @@
                             <li>Auth flow: JWT, OAuth2, SAML, API keys</li>
                             <li>Server-side tech: Node, PHP, Python (Django/Flask), Java</li>
                             <li>Database: SQL, NoSQL — query patterns dasar</li>
+                            <li>Content Security Policy (CSP) dan security headers</li>
+                            <li>Browser DevTools: Network tab, Console, Application storage</li>
+                            <li>Microservices architecture dan API gateway patterns</li>
+                            <li>Web caching: CDN, browser cache, reverse proxy</li>
                         </ul>
+                        <div class="slabel">Tools</div>
+                        <div class="pills"><span class="pill">Browser DevTools</span><span class="pill">Postman</span><span class="pill">curl</span><span class="pill">httpie</span></div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
                             <li><span class="rtag rfree">Free</span>
@@ -573,6 +655,37 @@
                                 <div><a class="rname" href="https://portswigger.net/web-security"
                                         target="_blank">PortSwigger Web Security Academy</a><span class="rdesc">Lab
                                         interaktif + teori — standar industri bug bounty</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@LiveOverflow"
+                                        target="_blank">LiveOverflow (YouTube)</a><span class="rdesc">Video mendalam tentang web hacking dan browser exploitation</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://web.dev/learn/"
+                                        target="_blank">web.dev Learn - Google</a><span class="rdesc">Panduan modern web development dari Google (HTML, CSS, JS)</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@NahamSec"
+                                        target="_blank">NahamSec (YouTube)</a><span class="rdesc">Bug bounty hunter — tips web app hacking dan recon</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://owasp.org/www-project-webgoat/"
+                                        target="_blank">OWASP WebGoat</a><span class="rdesc">Aplikasi sengaja rentan untuk belajar web security dasar</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://juice-shop.herokuapp.com/"
+                                        target="_blank">OWASP Juice Shop</a><span class="rdesc">Modern vulnerable web app dengan 100+ challenge</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/httpindetail"
+                                        target="_blank">TryHackMe: HTTP in Detail</a><span class="rdesc">Memahami HTTP request/response secara interaktif</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/all-labs"
+                                        target="_blank">PortSwigger: All Labs (400+)</a><span class="rdesc">Koleksi lab web security terlengkap untuk semua level</span></div>
                             </li>
                         </ul>
                     </div>
@@ -592,7 +705,13 @@
                             <li>Hash functions: SHA-256, MD5, length extension attack</li>
                             <li>JWT structure: header.payload.signature — attack vectors</li>
                             <li>Random number generation: PRNG vs CSPRNG</li>
+                            <li>Key exchange: Diffie-Hellman, ECDH, forward secrecy</li>
+                            <li>PKI: Certificate Authority, X.509, certificate pinning</li>
+                            <li>Password hashing: bcrypt, scrypt, argon2 — timing attacks</li>
+                            <li>Homomorphic encryption dan zero-knowledge proofs (awareness)</li>
                         </ul>
+                        <div class="slabel">Tools</div>
+                        <div class="pills"><span class="pill">openssl</span><span class="pill">hashcat</span><span class="pill">John the Ripper</span><span class="pill">CyberChef</span></div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
                             <li><span class="rtag rfree">Free</span>
@@ -602,8 +721,39 @@
                             </li>
                             <li><span class="rtag rfree">Free</span>
                                 <div><a class="rname" href="https://www.coursera.org/learn/crypto"
-                                        target="_blank">Coursera: Cryptography I – Stanford (audit gratis)</a><span
+                                        target="_blank">Coursera: Cryptography I - Stanford (audit gratis)</a><span
                                         class="rdesc">Kursus formal kriptografi dari Dan Boneh</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@Computerphile"
+                                        target="_blank">Computerphile (YouTube)</a><span class="rdesc">Video kriptografi dan keamanan komputer yang mudah dipahami</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://gchq.github.io/CyberChef/"
+                                        target="_blank">CyberChef - GCHQ</a><span class="rdesc">Tool online encode/decode/encrypt/hash — sangat berguna untuk CTF</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://cryptohack.org/"
+                                        target="_blank">CryptoHack</a><span class="rdesc">Platform gamifikasi belajar kriptografi modern melalui challenge</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://cryptohack.org/"
+                                        target="_blank">CryptoHack Challenges</a><span class="rdesc">Challenge kriptografi interaktif: RSA, AES, hashing, dll.</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://picoctf.org/"
+                                        target="_blank">picoCTF: Cryptography</a><span class="rdesc">Kategori crypto CTF untuk pemula dari Carnegie Mellon</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/cryptographyfordummies"
+                                        target="_blank">TryHackMe: Cryptography for Dummies</a><span class="rdesc">Pengenalan kriptografi dengan hands-on exercises</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://id0-rsa.pub/"
+                                        target="_blank">id0-rsa.pub</a><span class="rdesc">Challenge kriptografi fokus pada RSA dan math-based attacks</span></div>
                             </li>
                         </ul>
                     </div>
@@ -633,13 +783,17 @@
                             <li>Email harvesting: OSINT untuk attack surface</li>
                             <li>Wayback Machine & cached content analysis</li>
                             <li>Cloud asset discovery (S3, GCS bucket enumeration)</li>
+                            <li>Social media OSINT: LinkedIn, Twitter untuk tech stack hints</li>
+                            <li>DNS record types deep dive: SPF, DKIM, DMARC analysis</li>
+                            <li>Favicon hashing untuk fingerprinting (mmh3)</li>
+                            <li>JavaScript file analysis untuk endpoint & secret discovery</li>
                         </ul>
                         <div class="slabel">Tools</div>
                         <div class="pills"><span class="pill">Amass</span><span class="pill">subfinder</span><span
                                 class="pill">dnsx</span><span class="pill">httpx</span><span
                                 class="pill">shodan-cli</span><span class="pill">gau</span><span
                                 class="pill">trufflehog</span><span class="pill">theHarvester</span><span
-                                class="pill">nuclei</span></div>
+                                class="pill">nuclei</span><span class="pill">waybackurls</span><span class="pill">github-dorker</span></div>
                         <div class="slabel">Metodologi Tambahan</div>
                         <ul class="ulist">
                             <li>Passive vs Active recon — kapan memilih masing-masing</li>
@@ -669,6 +823,37 @@
                                         target="_blank">Zaid – Ethical Hacking from Scratch (Udemy)</a><span
                                         class="rdesc">Recon & tools dasar — sering diskon sekitar Rp 100rb</span></div>
                             </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@NahamSec"
+                                        target="_blank">NahamSec: Recon Methodology (YouTube)</a><span class="rdesc">Metodologi recon bug bounty dari hunter berpengalaman</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://github.com/nahamsec/Resources-for-Beginner-Bug-Bounty-Hunters"
+                                        target="_blank">Resources for Beginner Bug Bounty Hunters</a><span class="rdesc">Koleksi resource recon dan bug bounty dari NahamSec</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://osintframework.com/"
+                                        target="_blank">OSINT Framework</a><span class="rdesc">Peta lengkap tools dan teknik OSINT terorganisir per kategori</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/passiverecon"
+                                        target="_blank">TryHackMe: Passive Reconnaissance</a><span class="rdesc">Lab guided passive recon dengan WHOIS, nslookup, dan Shodan</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/activerecon"
+                                        target="_blank">TryHackMe: Active Reconnaissance</a><span class="rdesc">Lab active recon: ping, traceroute, nmap, telnet</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://app.hackthebox.com/starting-point"
+                                        target="_blank">HackTheBox: Starting Point</a><span class="rdesc">Mesin pemula dengan guided recon methodology</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.tracelabs.org/initiatives/search-party"
+                                        target="_blank">Trace Labs OSINT CTF</a><span class="rdesc">CTF OSINT berbasis misi sosial — recon skills nyata</span></div>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -689,11 +874,15 @@
                             <li>Authentication & authorization boundary mapping</li>
                             <li>Third-party integrations & SDK identification</li>
                             <li>API versioning — menemukan endpoint versi lama</li>
+                            <li>Hidden parameter discovery via Arjun & Param Miner</li>
+                            <li>Mobile app reverse engineering untuk API endpoint</li>
+                            <li>GraphQL introspection & schema extraction</li>
+                            <li>Server-side technology leak via response headers</li>
                         </ul>
                         <div class="slabel">Tools</div>
                         <div class="pills"><span class="pill">Burp Suite</span><span class="pill">wafw00f</span><span
                                 class="pill">whatweb</span><span class="pill">linkfinder</span><span
-                                class="pill">getJS</span><span class="pill">katana</span></div>
+                                class="pill">getJS</span><span class="pill">katana</span><span class="pill">Arjun</span><span class="pill">ParamSpider</span></div>
                         <div class="slabel">Output yang Diharapkan</div>
                         <ul class="ulist">
                             <li>Daftar endpoint terstruktur (method, param, auth required)</li>
@@ -711,6 +900,37 @@
                                 <div><a class="rname" href="https://github.com/GerbenJavado/LinkFinder"
                                         target="_blank">LinkFinder – JS Endpoint Extraction</a><span class="rdesc">Tool
                                         ekstraksi endpoint dari file JavaScript</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@InsiderPhD"
+                                        target="_blank">InsiderPhD (YouTube)</a><span class="rdesc">Tutorial bug bounty untuk pemula, termasuk surface mapping</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://github.com/s0md3v/Arjun"
+                                        target="_blank">Arjun - Hidden Parameter Discovery</a><span class="rdesc">Tool otomatis untuk menemukan hidden HTTP parameters</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/graphql"
+                                        target="_blank">PortSwigger: GraphQL API Vulnerabilities</a><span class="rdesc">Mapping dan exploitation GraphQL API</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/contentdiscovery"
+                                        target="_blank">TryHackMe: Content Discovery</a><span class="rdesc">Lab guided untuk menemukan hidden content dan endpoint</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/information-disclosure/exploiting"
+                                        target="_blank">PortSwigger: Information Disclosure Labs</a><span class="rdesc">Lab menemukan informasi sensitif pada target</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/owasptop10"
+                                        target="_blank">TryHackMe: OWASP Top 10</a><span class="rdesc">Hands-on dengan top 10 kerentanan termasuk information disclosure</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.yourwaf.com/"
+                                        target="_blank">YourWAF - WAF Detection Practice</a><span class="rdesc">Tool untuk berlatih fingerprinting WAF pada target</span></div>
                             </li>
                         </ul>
                     </div>
@@ -740,10 +960,14 @@
                             <li>IDOR: parameter manipulation & object reference abuse</li>
                             <li>Mass assignment vulnerability probing</li>
                             <li>Rate limiting & anti-automation detection mapping</li>
+                            <li>HTTP verb tampering: GET vs POST vs PUT vs PATCH</li>
+                            <li>File inclusion testing: LFI/RFI dengan path traversal</li>
+                            <li>Open redirect detection dan chaining potential</li>
+                            <li>Host header injection dan virtual host routing abuse</li>
                         </ul>
                         <div class="slabel">Tools</div>
                         <div class="pills"><span class="pill">Burp Suite Pro</span><span class="pill">nuclei</span><span
-                                class="pill">dalfox</span><span class="pill">sqlmap</span><span class="pill">ffuf</span>
+                                class="pill">dalfox</span><span class="pill">sqlmap</span><span class="pill">ffuf</span><span class="pill">OWASP ZAP</span><span class="pill">nikto</span>
                         </div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
@@ -761,6 +985,37 @@
                                 <div><a class="rname" href="https://www.youtube.com/@HackerSploit"
                                         target="_blank">HackerSploit – Web Penetration Testing</a><span
                                         class="rdesc">Tutorial web hacking dengan tools populer</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://owasp.org/www-project-web-security-testing-guide/"
+                                        target="_blank">OWASP Web Security Testing Guide (WSTG)</a><span class="rdesc">Panduan testing web security terlengkap dari OWASP</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@IppSec"
+                                        target="_blank">IppSec (YouTube)</a><span class="rdesc">Walkthrough HackTheBox machines — teknik probing nyata</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://hackerone.com/hacktivity"
+                                        target="_blank">HackerOne Hacktivity</a><span class="rdesc">Laporan bug bounty yang sudah disclosed — studi kasus nyata</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://github.com/digininja/DVWA"
+                                        target="_blank">DVWA (Damn Vulnerable Web App)</a><span class="rdesc">Aplikasi rentan klasik untuk latihan OWASP Top 10</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/dvwa"
+                                        target="_blank">TryHackMe: DVWA Room</a><span class="rdesc">DVWA yang sudah di-deploy di cloud — langsung praktek</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/logic-flaws"
+                                        target="_blank">PortSwigger: Business Logic Labs</a><span class="rdesc">Lab khusus testing business logic vulnerability</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.hackthebox.com/hacker/hacking-labs"
+                                        target="_blank">HackTheBox: Web Challenges</a><span class="rdesc">Challenge web hacking dari easy sampai insane</span></div>
                             </li>
                         </ul>
                     </div>
@@ -780,23 +1035,28 @@
                             <li>Boundary value: integer overflow, null byte, max length</li>
                             <li>Format fuzzing: JSON, XML, multipart, protobuf</li>
                             <li>State machine fuzzing: request sequence permutation</li>
+                            <li>Directory/file brute-forcing dengan wordlist kustom</li>
+                            <li>Virtual host fuzzing untuk menemukan hidden vhosts</li>
+                            <li>Parameter value fuzzing: special characters & encodings</li>
                         </ul>
                         <div class="slabel">Teknik Lanjutan</div>
                         <ul class="ulist">
                             <li>Coverage-guided fuzzing (AFL++, libFuzzer)</li>
                             <li>Grammar-based fuzzing untuk parser target</li>
                             <li>Race condition fuzzing via concurrent requests</li>
+                            <li>Corpus distillation & seed selection strategies</li>
+                            <li>Mutation scheduling: energy-based vs uniform random</li>
                         </ul>
                         <div class="slabel">Tools</div>
                         <div class="pills"><span class="pill">ffuf</span><span class="pill">wfuzz</span><span
                                 class="pill">AFL++</span><span class="pill">LibAFL</span><span
-                                class="pill">boofuzz</span><span class="pill">Burp Intruder</span></div>
+                                class="pill">boofuzz</span><span class="pill">Burp Intruder</span><span class="pill">feroxbuster</span><span class="pill">gobuster</span></div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
                             <li><span class="rtag rpaper">Paper</span>
                                 <div><a class="rname" href="https://arxiv.org/abs/1812.00140"
                                         target="_blank">Fuzzing: Art, Science, and Engineering (IEEE TSE)</a><span
-                                        class="rdesc">Manès et al. — fondasi matematis fuzzing matrix</span></div>
+                                        class="rdesc">Manes et al. — fondasi matematis fuzzing matrix</span></div>
                             </li>
                             <li><span class="rtag rfree">Free</span>
                                 <div><a class="rname"
@@ -809,6 +1069,33 @@
                                         href="https://portswigger.net/research/http-desync-attacks-request-smuggling-reborn"
                                         target="_blank">HTTP Desync Attacks – James Kettle (Black Hat)</a><span
                                         class="rdesc">Differential fuzzing CL vs TE dalam konteks nyata</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://github.com/ffuf/ffuf"
+                                        target="_blank">ffuf Documentation & Tutorial</a><span class="rdesc">Fuzz Faster U Fool — tool fuzzing web tercepat saat ini</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@LiveOverflow"
+                                        target="_blank">LiveOverflow: Fuzzing Series (YouTube)</a><span class="rdesc">Video tutorial fuzzing dari dasar hingga coverage-guided</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/dvwa"
+                                        target="_blank">TryHackMe: DVWA (Brute Force Module)</a><span class="rdesc">Praktek brute force dan fuzzing pada DVWA</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/request-smuggling"
+                                        target="_blank">PortSwigger: HTTP Request Smuggling Labs</a><span class="rdesc">Lab interaktif request smuggling — fuzzing CL vs TE</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://github.com/antonio-morales/Fuzzing101"
+                                        target="_blank">Fuzzing101 (GitHub)</a><span class="rdesc">10 exercise guided fuzzing dengan AFL++ — dari binary hingga library</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/dvwa"
+                                        target="_blank">TryHackMe: ffuf Room</a><span class="rdesc">Lab dedicated untuk belajar web fuzzing dengan ffuf</span></div>
                             </li>
                         </ul>
                     </div>
@@ -835,6 +1122,9 @@
                             <li>Template injection mutation (SSTI: Jinja2, Twig, Freemarker)</li>
                             <li>Polyglot payload construction (XSS+SSTI+SQLi)</li>
                             <li>Prototype pollution mutation untuk Node.js backend</li>
+                            <li>Parameter pollution: HPP di query string dan body</li>
+                            <li>Encoding chain mutation: double/triple encode</li>
+                            <li>Payload obfuscation via Unicode normalization</li>
                         </ul>
                         <div class="slabel">Modul Tambahan</div>
                         <ul class="ulist">
@@ -842,6 +1132,8 @@
                             <li>Deserialization gadget chaining (Java, PHP, Python pickle)</li>
                             <li>GraphQL introspection abuse & mutation testing</li>
                             <li>SSRF mutation: cloud metadata, internal service probing</li>
+                            <li>NoSQL injection: MongoDB operator injection, JSON injection</li>
+                            <li>LDAP injection & command injection via OS command context</li>
                         </ul>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
@@ -862,6 +1154,33 @@
                                         target="_blank">PortSwigger: Insecure Deserialization</a><span class="rdesc">Lab
                                         deserialization attack dari dasar hingga RCE</span></div>
                             </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://github.com/carlospolop/hacktricks"
+                                        target="_blank">HackTricks Book (GitHub)</a><span class="rdesc">Wiki komunitas dengan payload dan teknik exploitation terlengkap</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@PwnFunction"
+                                        target="_blank">PwnFunction: Prototype Pollution (YouTube)</a><span class="rdesc">Penjelasan visual prototype pollution di JavaScript</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/server-side-template-injection/exploiting"
+                                        target="_blank">PortSwigger: SSTI Exploitation Labs</a><span class="rdesc">Lab SSTI dari identification sampai RCE di berbagai template engine</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://pentesterlab.com/exercises/prototype_pollution"
+                                        target="_blank">PentesterLab: Prototype Pollution</a><span class="rdesc">Exercise khusus prototype pollution di Node.js</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/xxe"
+                                        target="_blank">PortSwigger: XXE Labs</a><span class="rdesc">Lab XML External Entity dari basic hingga blind XXE via OOB</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.yourwaf.com/"
+                                        target="_blank">VulnHub: Deserialization Machines</a><span class="rdesc">VM untuk praktek deserialization attack di Java/PHP</span></div>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -880,6 +1199,9 @@
                             <li>Unicode normalization: homoglyphs, NFKC attacks</li>
                             <li>HTTP header injection & CRLF injection</li>
                             <li>WAF bypass: case variation, comment insertion, whitespace</li>
+                            <li>Chunked transfer encoding abuse untuk WAF evasion</li>
+                            <li>NULL byte injection untuk filter bypass</li>
+                            <li>Backslash tricks dan alternative character representations</li>
                         </ul>
                         <div class="slabel">Teknik Lanjutan</div>
                         <ul class="ulist">
@@ -887,6 +1209,8 @@
                             <li>Cache deception & cache poisoning bypass</li>
                             <li>Content-Type confusion (JSON as XML, multipart bypass)</li>
                             <li>IP spoofing via X-Forwarded-For, X-Real-IP</li>
+                            <li>Browser parsing differential exploitation (IE vs Chrome vs Firefox)</li>
+                            <li>Regex bypass: catastrophic backtracking, special quantifiers</li>
                         </ul>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
@@ -907,6 +1231,33 @@
                                         target="_blank">Differential Testing for Software – McKeeman (ACM)</a><span
                                         class="rdesc">Fondasi matematis kenapa differential analysis valid</span></div>
                             </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://github.com/0xInfection/Awesome-WAF"
+                                        target="_blank">Awesome WAF (GitHub)</a><span class="rdesc">Koleksi teknik bypass WAF terlengkap dari komunitas</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/web-cache-poisoning"
+                                        target="_blank">PortSwigger: Web Cache Poisoning</a><span class="rdesc">Teori dan lab cache poisoning mendalam</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/request-smuggling"
+                                        target="_blank">PortSwigger: Request Smuggling Labs</a><span class="rdesc">Lab HTTP desync dari CL.TE hingga HTTP/2 downgrade</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/web-cache-poisoning"
+                                        target="_blank">PortSwigger: Cache Poisoning Labs</a><span class="rdesc">Lab interaktif web cache poisoning exploitation</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/dvwa"
+                                        target="_blank">TryHackMe: WAF Bypass Techniques</a><span class="rdesc">Lab praktek bypass filter dan WAF rules</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://pentesterlab.com/"
+                                        target="_blank">PentesterLab: Encoding & Filter Bypass</a><span class="rdesc">Exercises encoding-based bypass techniques</span></div>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -925,13 +1276,18 @@
                             <li>SQL injection: data extraction, file read/write, OOB</li>
                             <li>Race condition exploitation (TOCTOU, limit bypass)</li>
                             <li>Deserialization exploitation full chain</li>
+                            <li>Server-side request forgery: protocol smuggling (gopher, dict)</li>
+                            <li>Command injection: chaining operators (;, |, &&, ||, $())</li>
+                            <li>File inclusion to RCE: log poisoning, PHP wrappers</li>
                         </ul>
                         <div class="slabel">Modul Lanjutan</div>
                         <ul class="ulist">
                             <li>OAuth2 attack chains: token leakage, redirect hijack</li>
-                            <li>JWT attacks: alg:none, RS256→HS256, kid injection</li>
+                            <li>JWT attacks: alg:none, RS256-HS256, kid injection</li>
                             <li>CORS misconfiguration full exploitation</li>
                             <li>Subdomain takeover — exploit lifecycle</li>
+                            <li>WebSocket hijacking dan cross-site WebSocket attacks</li>
+                            <li>HTTP/2 exclusive attack vectors (CONTINUATION flood, etc.)</li>
                         </ul>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
@@ -952,6 +1308,33 @@
                                         href="https://portswigger.net/research/oauth-2-0-the-state-of-oauth-hacking"
                                         target="_blank">PortSwigger: OAuth 2.0 Hacking State</a><span
                                         class="rdesc">Teknik serangan OAuth2 end-to-end</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://pentesterlab.com/"
+                                        target="_blank">PentesterLab - Exploitation Exercises</a><span class="rdesc">Exercise exploit chaining step-by-step dari white/yellow hingga black badge</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@IppSec"
+                                        target="_blank">IppSec (YouTube)</a><span class="rdesc">Walkthrough HackTheBox — mendemonstrasikan exploit chain nyata</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/oauth"
+                                        target="_blank">PortSwigger: OAuth Authentication Labs</a><span class="rdesc">Lab eksploitasi OAuth2 dari token theft hingga ATO</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://portswigger.net/web-security/jwt"
+                                        target="_blank">PortSwigger: JWT Attack Labs</a><span class="rdesc">Lab serangan JWT: alg confusion, key injection, dll.</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.vulnhub.com/"
+                                        target="_blank">VulnHub: Exploitation Machines</a><span class="rdesc">VM vulnerable untuk praktek exploitation full chain offline</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://exploit.education/"
+                                        target="_blank">Exploit Education (Phoenix, Protostar)</a><span class="rdesc">Challenge exploitation dari memory corruption hingga format string</span></div>
                             </li>
                         </ul>
                     </div>
@@ -977,6 +1360,10 @@
                             <li>Internal recon: process list, open ports, cron jobs</li>
                             <li>Credential hunting: config files, env vars, bash history</li>
                             <li>Persistence: crontab, systemd service, .bashrc, SSH key</li>
+                            <li>Situational awareness: who, w, last, logged-in users</li>
+                            <li>File system analysis: sensitive files, writable locations</li>
+                            <li>Network enumeration: arp -a, netstat, internal services</li>
+                            <li>Antivirus/EDR detection dan evasion awareness</li>
                         </ul>
                         <div class="slabel">Modul Cloud (Modern)</div>
                         <ul class="ulist">
@@ -984,11 +1371,12 @@
                             <li>IAM privilege escalation via misconfigured roles</li>
                             <li>Container escape: Docker socket, privileged container</li>
                             <li>Kubernetes RBAC misconfiguration abuse</li>
+                            <li>Serverless function exploitation: Lambda, Cloud Functions</li>
                         </ul>
                         <div class="slabel">Tools</div>
                         <div class="pills"><span class="pill">linpeas</span><span class="pill">pspy</span><span
                                 class="pill">mimikatz</span><span class="pill">BeRoot</span><span class="pill">AWS
-                                CLI</span><span class="pill">kubectl</span></div>
+                                CLI</span><span class="pill">kubectl</span><span class="pill">winpeas</span><span class="pill">Seatbelt</span></div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
                             <li><span class="rtag rfree">Free</span>
@@ -1006,6 +1394,33 @@
                                 <div><a class="rname" href="https://cloudsecdocs.com/"
                                         target="_blank">CloudSecDocs</a><span class="rdesc">Panduan post-exploitation di
                                         cloud environment</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://gtfobins.github.io/"
+                                        target="_blank">GTFOBins</a><span class="rdesc">Database binary Linux yang bisa dieksploitasi untuk privilege escalation</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://lolbas-project.github.io/"
+                                        target="_blank">LOLBAS Project</a><span class="rdesc">Living Off The Land Binaries — teknik Windows post-exploitation</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/linprivesc"
+                                        target="_blank">TryHackMe: Linux Privilege Escalation</a><span class="rdesc">Lab guided privesc Linux: SUID, cron, path, capabilities</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/windowsprivesc20"
+                                        target="_blank">TryHackMe: Windows Privilege Escalation</a><span class="rdesc">Lab guided privesc Windows: services, registry, tokens</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.vulnhub.com/series/lin.security,244/"
+                                        target="_blank">VulnHub: Lin.Security</a><span class="rdesc">VM khusus praktek Linux privilege escalation</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://app.hackthebox.com/tracks/Beginner-Track"
+                                        target="_blank">HackTheBox: Beginner Track</a><span class="rdesc">Machines dengan post-exploitation pathway untuk pemula</span></div>
                             </li>
                         </ul>
                     </div>
@@ -1025,6 +1440,9 @@
                             <li>Credential reuse across services dalam satu infrastruktur</li>
                             <li>Pivoting: SSH tunneling, SOCKS proxy via compromised host</li>
                             <li>Internal service discovery (SMB, NFS, internal APIs, DB)</li>
+                            <li>Token impersonation dan privilege delegation abuse</li>
+                            <li>WMI, PSExec, WinRM untuk remote execution</li>
+                            <li>Network segmentation bypass techniques</li>
                         </ul>
                         <div class="slabel">Framework & Teknik Lanjutan</div>
                         <ul class="ulist">
@@ -1032,11 +1450,13 @@
                             <li>Active Directory: BloodHound path analysis, Kerberoasting</li>
                             <li>DCSync, AS-REP Roasting, Golden/Silver Ticket</li>
                             <li>Cloud lateral movement: AssumeRole, cross-account trust</li>
+                            <li>Relay attacks: NTLM relay, SMB relay, IPv6 MITM</li>
+                            <li>Certificate abuse: ADCS exploitation (ESC1-ESC8)</li>
                         </ul>
                         <div class="slabel">Tools</div>
                         <div class="pills"><span class="pill">BloodHound</span><span class="pill">CrackMapExec</span><span
                                 class="pill">impacket</span><span class="pill">chisel</span><span
-                                class="pill">ligolo-ng</span></div>
+                                class="pill">ligolo-ng</span><span class="pill">Rubeus</span><span class="pill">Certify</span></div>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
                             <li><span class="rtag rfree">Free</span>
@@ -1055,6 +1475,33 @@
                                         target="_blank">HackTheBox Pro Labs – Offshore</a><span class="rdesc">Simulasi
                                         Active Directory enterprise + lateral movement</span></div>
                             </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://github.com/S1ckB0y1337/Active-Directory-Exploitation-Cheat-Sheet"
+                                        target="_blank">AD Exploitation Cheat Sheet (GitHub)</a><span class="rdesc">Referensi teknik serangan Active Directory terlengkap</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@ippsec"
+                                        target="_blank">IppSec: AD Machines Walkthrough (YouTube)</a><span class="rdesc">Walkthrough HackTheBox machines dengan Active Directory</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/wreath"
+                                        target="_blank">TryHackMe: Wreath Network</a><span class="rdesc">Lab multi-machine pivoting dan lateral movement guided</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://tryhackme.com/room/introtoshells"
+                                        target="_blank">TryHackMe: Active Directory Basics</a><span class="rdesc">Pengenalan AD, domain controller, dan user management</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.hackthebox.com/hacker/pro-labs"
+                                        target="_blank">HackTheBox: Dante Pro Lab</a><span class="rdesc">Lab jaringan multi-subnet dengan pivoting dan credential reuse</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://github.com/Orange-Cyberdefense/GOAD"
+                                        target="_blank">GOAD - Game of Active Directory</a><span class="rdesc">Lab AD lokal dengan 5 machines — setup lengkap untuk praktek</span></div>
+                            </li>
                         </ul>
                     </div>
                 </div>
@@ -1068,10 +1515,13 @@
                         <div class="slabel">Unit Fundamental</div>
                         <ul class="ulist">
                             <li>Isolasi variabel penyebab — why does this bug exist?</li>
-                            <li>Code path tracing: source → sink analysis</li>
+                            <li>Code path tracing: source - sink analysis</li>
                             <li>Reproducibility test: variasi environment & kondisi</li>
                             <li>Version-specific analysis: changelog, diff, CVE correlation</li>
                             <li>Patch analysis: membaca patch untuk menemukan bypass</li>
+                            <li>Dependency analysis: third-party library sebagai root cause</li>
+                            <li>Configuration vs code bug: environment-specific triggers</li>
+                            <li>Impact assessment: worst-case scenario modeling</li>
                         </ul>
                         <div class="slabel">Metodologi Formal</div>
                         <ul class="ulist">
@@ -1079,6 +1529,8 @@
                             <li>Fault tree analysis untuk sistem kompleks</li>
                             <li>NIST SP 800-40 Rev.3 framework</li>
                             <li>Variant analysis: mencari bug serupa di codebase yang sama</li>
+                            <li>Regression testing methodology setelah patch</li>
+                            <li>CWE mapping: menghubungkan bug ke Common Weakness Enumeration</li>
                         </ul>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
@@ -1097,6 +1549,33 @@
                                 <div><a class="rname" href="https://cve.mitre.org/" target="_blank">MITRE CVE
                                         Database</a><span class="rdesc">Referensi root cause per CVE untuk studi
                                         kasus</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://cwe.mitre.org/"
+                                        target="_blank">CWE - Common Weakness Enumeration</a><span class="rdesc">Taksonomi kelemahan software — peta root cause terstruktur</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://securitylab.github.com/"
+                                        target="_blank">GitHub Security Lab</a><span class="rdesc">Analisis kerentanan open-source dengan CodeQL dan variant analysis</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://googleprojectzero.blogspot.com/"
+                                        target="_blank">Google Project Zero Case Studies</a><span class="rdesc">Baca dan analisis RCA dari bug zero-day nyata</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://github.com/niccokunzmann/write-ups"
+                                        target="_blank">CTF Writeups Analysis</a><span class="rdesc">Baca writeup CTF dan identifikasi root cause setiap vulnerability</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://securitylab.github.com/research/"
+                                        target="_blank">GitHub Security Lab: CodeQL Challenges</a><span class="rdesc">Gunakan CodeQL untuk menemukan variant bug di open-source</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://nvd.nist.gov/"
+                                        target="_blank">NVD: Patch Diff Analysis Exercise</a><span class="rdesc">Pilih CVE, baca patch, identifikasi root cause dan potensi bypass</span></div>
                             </li>
                         </ul>
                     </div>
@@ -1123,6 +1602,9 @@
                             <li>Payload optimization: ukuran & latency minimal</li>
                             <li>Idempotency: exploit bisa dijalankan ulang tanpa kerusakan</li>
                             <li>Environment variance: staging vs production behavior</li>
+                            <li>Error handling dalam exploit: graceful failure</li>
+                            <li>Dependency management: external services availability</li>
+                            <li>Timeout dan retry logic untuk network-based exploits</li>
                         </ul>
                         <div class="slabel">Modul Lanjutan</div>
                         <ul class="ulist">
@@ -1131,6 +1613,8 @@
                             <li>Rollback plan untuk setiap tahap eksploitasi</li>
                             <li>PoC hardening: parameter validation sebelum eksekusi</li>
                             <li>Multi-environment testing: dev, staging, production behavior</li>
+                            <li>Exploit weaponization vs safe PoC — knowing the boundary</li>
+                            <li>Automated exploit verification pipeline</li>
                         </ul>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
@@ -1144,6 +1628,33 @@
                                         href="https://docs.hackerone.com/en/articles/8476468-how-to-write-a-good-vulnerability-report"
                                         target="_blank">HackerOne: Writing Good Reports</a><span class="rdesc">Panduan
                                         stability testing dalam konteks bug bounty</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.youtube.com/@STOKfredrik"
+                                        target="_blank">STOK (YouTube)</a><span class="rdesc">Tips menulis PoC yang reliable untuk bug bounty submission</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://github.com/projectdiscovery/nuclei-templates"
+                                        target="_blank">Nuclei Templates (GitHub)</a><span class="rdesc">Contoh template exploit yang reliable dan terstruktur</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.exploit-db.com/"
+                                        target="_blank">Exploit-DB: PoC Analysis Exercise</a><span class="rdesc">Pilih 5 exploit, analisis: mana yang stable, mana yang fragile, mengapa?</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://github.com/projectdiscovery/nuclei"
+                                        target="_blank">Nuclei Template Writing</a><span class="rdesc">Tulis nuclei template untuk vulnerability yang sudah ditemukan</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://ctftime.org/"
+                                        target="_blank">CTFtime: Exploit Development CTFs</a><span class="rdesc">Ikuti CTF kategori pwn/exploit untuk praktek menulis exploit stabil</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://hackerone.com/hacktivity"
+                                        target="_blank">HackerOne Hacktivity: PoC Study</a><span class="rdesc">Pelajari disclosed reports — analisis kualitas PoC yang diterima</span></div>
                             </li>
                         </ul>
                     </div>
@@ -1162,6 +1673,9 @@
                             <li>Dampak bisnis: CIA triad dalam konteks aset spesifik</li>
                             <li>Langkah mitigasi struktural (bukan sekedar patch)</li>
                             <li>Executive summary vs technical detail — dua audiens berbeda</li>
+                            <li>Timeline documentation: kapan ditemukan, kapan dilaporkan</li>
+                            <li>Reproduksi langkah demi langkah yang bisa diikuti developer</li>
+                            <li>Attack tree visualization untuk complex vulnerabilities</li>
                         </ul>
                         <div class="slabel">Modul Tambahan</div>
                         <ul class="ulist">
@@ -1169,6 +1683,8 @@
                             <li>Responsible disclosure timeline & komunikasi profesional</li>
                             <li>Pentest report format: professional deliverable</li>
                             <li>CVSS 4.0 — perubahan dari CVSS 3.1 dan cara penggunaannya</li>
+                            <li>Markdown/LaTeX formatting untuk laporan profesional</li>
+                            <li>Video PoC recording: tools dan best practices</li>
                         </ul>
                         <div class="slabel">Sumber Belajar</div>
                         <ul class="rlist">
@@ -1187,6 +1703,33 @@
                                 <div><a class="rname" href="https://bugcrowd.com/resources/levelup"
                                         target="_blank">Bugcrowd LevelUp – Reporting Skills</a><span class="rdesc">Video
                                         dan panduan menulis laporan bug yang diterima</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://docs.hackerone.com/en/articles/8476468-how-to-write-a-good-vulnerability-report"
+                                        target="_blank">HackerOne: Report Writing Guide</a><span class="rdesc">Panduan resmi menulis laporan vulnerability yang efektif</span></div>
+                            </li>
+                            <li><span class="rtag rfree">Free</span>
+                                <div><a class="rname" href="https://www.bugbountyhunter.com/methodology/"
+                                        target="_blank">Bug Bounty Hunter Methodology</a><span class="rdesc">Metodologi end-to-end dari hunting hingga reporting</span></div>
+                            </li>
+                        </ul>
+                        <div class="slabel">Latihan Mandiri</div>
+                        <ul class="rlist">
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://hackerone.com/hacktivity"
+                                        target="_blank">HackerOne Hacktivity: Report Study</a><span class="rdesc">Baca 10 disclosed report terbaik, analisis struktur dan gaya penulisan</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://github.com/juliocesarfort/public-pentesting-reports"
+                                        target="_blank">Public Pentest Report Analysis</a><span class="rdesc">Pilih 3 laporan, identifikasi: executive summary, findings, CVSS, remediation</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://ctftime.org/writeups"
+                                        target="_blank">CTFtime Writeups Practice</a><span class="rdesc">Tulis writeup CTF challenge yang sudah diselesaikan — latih kemampuan dokumentasi</span></div>
+                            </li>
+                            <li><span class="rtag rctf">Lab</span>
+                                <div><a class="rname" href="https://www.first.org/cvss/calculator/4.0"
+                                        target="_blank">CVSS 4.0 Calculator Practice</a><span class="rdesc">Latihan scoring 10 vulnerability berbeda dengan CVSS 4.0 calculator</span></div>
                             </li>
                         </ul>
                     </div>

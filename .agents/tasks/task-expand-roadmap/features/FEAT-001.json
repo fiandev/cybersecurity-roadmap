@@ -1,0 +1,31 @@
+{
+  "id": "FEAT-001",
+  "type": "feat",
+  "description": "Expand all Prasyarat (P.1-P.4) and Phase I-V chapters (Ch.1-Ch.12) with: (1) additional learning resources (free, community-based), (2) more detailed steps/topics in each chapter, and (3) a new 'Latihan Mandiri & Test Cases' section with community-based practice resources (CTFs, labs, vulnerable VMs, platforms like HackTheBox, TryHackMe, PentesterLab, VulnHub, DVWA, PortSwigger labs, etc.)",
+  "status": "completed",
+  "steps": [
+    "For each Prasyarat card (P.1 Jaringan & Protokol, P.2 Linux & Scripting, P.3 Web Application Fundamentals, P.4 Cryptography Dasar): Add 3-5 more topics to the 'Topik Utama' ulist, add 3-5 more free community resources to 'Sumber Belajar' rlist, and add a new slabel section 'Latihan Mandiri' with relevant practice platforms/CTF challenges.",
+    "For Phase I Recon (Ch.1 Deep Reconnaissance, Ch.2 Surface Mapping): Add 3-4 more topics to 'Unit Fundamental', add 3-4 more free resources, and add 'Latihan Mandiri' section with recon-focused CTF challenges and platforms (e.g., TryHackMe Recon rooms, HackTheBox starting point, OSINT challenges).",
+    "For Phase II Probing (Ch.3 The Common Vault, Ch.4 The Fuzzing Matrix): Add 3-4 more topics, add 3-4 more free resources, and add 'Latihan Mandiri' section with probing/fuzzing practice labs (e.g., DVWA, WebGoat, PortSwigger All Labs, HackTheBox web challenges).",
+    "For Phase III Persenjataan (Ch.5 Mutation Vault, Ch.6 Mutation & Evasion, Ch.7 Exploitation): Add 3-4 more topics, add 3-4 more free resources, and add 'Latihan Mandiri' section with exploitation practice (e.g., VulnHub machines, PentesterLab exercises, Exploit Education).",
+    "For Phase IV Eskalasi (Ch.8 Post-Exploitation, Ch.9 Lateral Movement, Ch.10 Root Cause Analysis): Add 3-4 more topics, add 3-4 more free resources, and add 'Latihan Mandiri' section with privilege escalation and post-exploitation labs (e.g., TryHackMe privilege escalation rooms, HackTheBox Pro Labs, Linux/Windows privesc practice).",
+    "For Phase V Finalisasi (Ch.11 Stability & Reliability, Ch.12 Documentation & Reporting): Add 3-4 more topics, add 3-4 more free resources, and add 'Latihan Mandiri' section with report writing practice and CTF writeup exercises.",
+    "Ensure all new content follows the existing HTML patterns: use ulist for topics, rlist with rtag badges for resources, pills for tools. All text in Bahasa Indonesia where appropriate (descriptions), English for tool/platform names. Use rfree tag for free resources.",
+    "Add a new CSS class 'rctf' (styled similar to rfree but with teal color) for CTF/lab resources to visually distinguish practice platforms from learning resources."
+  ],
+  "acceptance_criteria": [
+    "Each of the 16 cards (P.1-P.4 + Ch.1-Ch.12) has at least 3 additional topics in its topic list",
+    "Each card has at least 3 additional free community-based learning resources",
+    "Each card has a new 'Latihan Mandiri' section with at least 3 practice resources (CTFs, labs, platforms)",
+    "All HTML follows existing patterns (ulist, rlist, pills, rtag badges)",
+    "The page renders correctly with no broken HTML",
+    "All resource links point to real, well-known cybersecurity community platforms"
+  ],
+  "verification": [
+    "Validate HTML structure is well-formed by checking matching tags",
+    "Verify the file opens correctly in a browser context by checking no syntax errors in the HTML",
+    "Count that new resources and topics have been added to all 16 cards"
+  ],
+  "blocked_reason": null,
+  "findings": "Successfully added content to all 16 cards. Each card now has: (1) 3-4 additional topics in ulist, (2) 3-5 additional free community resources in rlist, (3) a new Latihan Mandiri section with 3-4 CTF/lab practice resources using the rctf tag. HTML structure validated as well-formed. Total of 64 new practice lab entries and many additional learning resources added. Resources span TryHackMe, HackTheBox, PortSwigger, VulnHub, CTFtime, CryptoHack, picoCTF, DVWA, Juice Shop, OverTheWire, and more."
+}
